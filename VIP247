@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chaibat Support</title>
+    <style>
+        /* Global Reset and Styling */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: #121212;
+            color: #ffffff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            text-align: center;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 700px;
+            padding: 20px;
+        }
+
+        /* Headings */
+        .main-heading, .sub-heading {
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .main-heading {
+            font-size: 28px;
+            margin-bottom: 25px;
+        }
+
+        .sub-heading {
+            font-size: 24px;
+            font-weight: 400;
+            margin-bottom: 30px;
+        }
+
+        /* Language Buttons */
+        .language-selector {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 40px;
+        }
+
+        .lang-btn {
+            background-color: #2a2a2a;
+            color: #ffffff;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+
+        .lang-btn.active {
+            background-color: #00fa9a;
+            color: #000000;
+            font-weight: 600;
+        }
+
+        .lang-btn:hover:not(.active) {
+            background-color: #3a3a3a;
+        }
+
+        /* Call to Action Text */
+        .cta-text {
+            color: #00fa9a;
+            font-size: 18px;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        /* WhatsApp Button */
+        .whatsapp-btn {
+            display: inline-block;
+            background-color: #25D366;
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: 500;
+            padding: 15px 40px;
+            border-radius: 50px;
+            margin-bottom: 80px;
+            transition: transform 0.2s, background-color 0.2s;
+        }
+
+        .whatsapp-btn:hover {
+            background-color: #20b858;
+            transform: scale(1.05);
+        }
+
+        /* Bottom Logo Section */
+        .logo-container {
+            display: flex;
+            justify-content: center;
+            align-items: flex-end;
+            gap: 10px;
+        }
+
+        .logo-text {
+            font-size: 72px;
+            font-weight: 900;
+            font-style: italic;
+            letter-spacing: -2px;
+            line-height: 1;
+            font-family: "Arial Black", Arial, sans-serif;
+        }
+
+        .logo-text .chai { color: #ffffff; }
+        .logo-text .bat { color: #dcb345; }
+
+        .chai-glass {
+            width: 70px;
+            height: auto;
+            margin-bottom: -5px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1 class="main-heading" id="heading1">➡️ FOR !D Message on WhatsApp</h1>
+
+        <div class="language-selector">
+            <button class="lang-btn active" data-lang="en">English</button>
+            <button class="lang-btn" data-lang="hi">हिन्दी</button>
+            <button class="lang-btn" data-lang="kn">ಕನ್ನಡ</button>
+            <button class="lang-btn" data-lang="ta">தமிழ்</button>
+            <button class="lang-btn" data-lang="te">తెలుగు</button>
+        </div>
+
+        <h2 class="sub-heading" id="heading2">➡️ FOR !D Message on WhatsApp</h2>
+
+        <div class="cta-text" id="cta-text">
+            <span>👇</span> Click below to message on WhatsApp
+        </div>
+
+        <a href="https://wa.me/919815141043?text=Hello" class="whatsapp-btn" id="wa-btn">Message on WhatsApp</a>
+
+        <div class="logo-container">
+            <div class="logo-text">
+                <span class="chai">CHAI</span><span class="bat">BAT</span>
+            </div>
+            <svg class="chai-glass" viewBox="0 0 100 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M45 5C40 15 55 20 45 30" stroke="white" stroke-width="4" stroke-linecap="round"/>
+                <path d="M60 10C55 20 70 25 60 35" stroke="white" stroke-width="4" stroke-linecap="round"/>
+                <path d="M75 15C70 25 85 30 75 40" stroke="white" stroke-width="4" stroke-linecap="round"/>
+                <ellipse cx="55" cy="45" rx="35" ry="10" stroke="white" stroke-width="4"/>
+                <path d="M21 48 L35 110 C37 115 73 115 75 110 L89 48" stroke="white" stroke-width="4" fill="none" stroke-linejoin="round"/>
+                <path d="M25 55 L34 108 C35 112 75 112 76 108 L85 55 Z" fill="#dcb345"/>
+                <ellipse cx="55" cy="55" rx="30" ry="7" fill="#dcb345" stroke="#b59030" stroke-width="2"/>
+                <path d="M35 55 L42 108" stroke="#b59030" stroke-width="3" stroke-linecap="round"/>
+                <path d="M45 55 L50 109" stroke="#b59030" stroke-width="3" stroke-linecap="round"/>
+                <path d="M55 55 L58 109" stroke="#b59030" stroke-width="3" stroke-linecap="round"/>
+                <path d="M65 55 L66 108" stroke="#b59030" stroke-width="3" stroke-linecap="round"/>
+                <path d="M75 55 L74 107" stroke="#b59030" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+        </div>
+    </div>
+
+    <script>
+        // Updated with your specific phone number for all languages
+        const translations = {
+            en: {
+                heading: "➡️ FOR !D Message on WhatsApp",
+                cta: "👇 Click below to message on WhatsApp",
+                btn: "Message on WhatsApp",
+                waLink: "https://wa.me/919815141043?text=Hello" 
+            },
+            hi: {
+                heading: "➡️ WhatsApp पर !D संदेश के लिए",
+                cta: "👇 WhatsApp पर संदेश भेजने के लिए नीचे क्लिक करें",
+                btn: "WhatsApp पर संदेश भेजें",
+                waLink: "https://wa.me/919815141043?text=नमस्ते"
+            },
+            kn: {
+                heading: "➡️ WhatsApp ನಲ್ಲಿ !D ಸಂದೇಶಕ್ಕಾಗಿ",
+                cta: "👇 WhatsApp ನಲ್ಲಿ ಸಂದೇಶ ಕಳುಹಿಸಲು ಕೆಳಗೆ ಕ್ಲಿಕ್ ಮಾಡಿ",
+                btn: "WhatsApp ನಲ್ಲಿ ಸಂದೇಶ ಕಳುಹಿಸಿ",
+                waLink: "https://wa.me/919815141043?text=ನಮಸ್ಕಾರ"
+            },
+            ta: {
+                heading: "➡️ WhatsApp இல் !D செய்திக்கு",
+                cta: "👇 WhatsApp இல் செய்தி அனுப்ப கீழே கிளிக் செய்யவும்",
+                btn: "WhatsApp இல் செய்தி அனுப்பவும்",
+                waLink: "https://wa.me/919815141043?text=வணக்கம்"
+            },
+            te: {
+                heading: "➡️ WhatsApp లో !D సందేశం కోసం",
+                cta: "👇 WhatsApp లో సందేశం పంపడానికి క్రింద క్లిక్ చేయండి",
+                btn: "WhatsApp లో సందేశం పంపండి",
+                waLink: "https://wa.me/919815141043?text=నమస్కారం"
+            }
+        };
+
+        const langBtns = document.querySelectorAll('.lang-btn');
+        const heading1 = document.getElementById('heading1');
+        const heading2 = document.getElementById('heading2');
+        const ctaText = document.getElementById('cta-text');
+        const waBtn = document.getElementById('wa-btn');
+
+        langBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelector('.lang-btn.active').classList.remove('active');
+                btn.classList.add('active');
+
+                const selectedLang = btn.getAttribute('data-lang');
+                const data = translations[selectedLang];
+
+                heading1.innerText = data.heading;
+                heading2.innerText = data.heading;
+                ctaText.innerHTML = `<span>👇</span> ${data.cta.replace('👇 ', '')}`;
+                
+                waBtn.innerText = data.btn;
+                waBtn.href = data.waLink; 
+            });
+        });
+    </script>
+</body>
+</html>
